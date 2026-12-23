@@ -74,9 +74,9 @@
           <ul class="tm-nav-list">
             <li class="tm-nav-item"><a class="tm-nav-link" href="#infinite">Home</a></li>
             <li class="tm-nav-item"><a class="tm-nav-link" href="#whatwedo">What We Do</a></li>
+            <li class="tm-nav-item"><a class="tm-nav-link" href="#gallery">Gallery</a></li>
             <li class="tm-nav-item"><a class="tm-nav-link" href="#pricing">Services</a></li>
             <li class="tm-nav-item"><a class="tm-nav-link" href="get-found-online.html">Get Found Online</a></li>
-            <li class="tm-nav-item"><a class="tm-nav-link" href="#gallery">Gallery</a></li>
             <li class="tm-nav-item"><a class="tm-nav-link" href="https://sitecraft-studio.com/blog">Blog</a></li>
             <li class="tm-nav-item"><a class="tm-nav-link" href="#contact">Contact</a></li>
           </ul>
@@ -148,6 +148,76 @@
           essential local SEO pieces in place so customers can actually find you. Delivered quickly, without 
           the cost or complexity of a full website build.</p>
         <a href="get-found-online.html" class="btn">Learn More – $250 to $350</a>
+      </div>
+    </section>
+
+    <!-- Recent Work / Gallery -->
+    <section id="gallery" class="sc-work" aria-labelledby="sc-work-heading">
+      <style>
+        .sc-work{--sc-navy:#102a43;--sc-teal:#0e7c86;--sc-orange:#e67e22;--sc-panel:#e8eef4;--sc-ink:#2d3741;background:var(--sc-panel);padding:72px 20px;color:var(--sc-ink);font-family:inherit}
+        .sc-work *{box-sizing:border-box}
+        .sc-work-inner{max-width:1180px;margin:0 auto}
+        .sc-work-eyebrow{margin:0 0 10px;color:var(--sc-teal);font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+        .sc-work h2{margin:0 0 14px;color:var(--sc-navy);font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.08}
+        .sc-work-sub{max-width:720px;margin:0 0 38px;font-size:1.12rem;line-height:1.55}
+        .sc-work-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
+        .sc-card{grid-column:span 2;background:#fff;border:1px solid #d3dee8;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(16,42,67,.12);transition:transform .25s ease,box-shadow .25s ease}
+        .sc-card:nth-child(-n+2){grid-column:span 3}
+        .sc-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(16,42,67,.14)}
+        .sc-browser{display:flex;align-items:center;gap:12px;padding:10px 14px;background:#eef2f6;border-bottom:1px solid #d3dee8}
+        .sc-dots{display:flex;gap:6px;flex:0 0 auto}
+        .sc-dots span{width:10px;height:10px;border-radius:50%;background:#c9bda9}
+        .sc-dots span:first-child{background:#e67e22}.sc-dots span:nth-child(2){background:#e9c46a}.sc-dots span:nth-child(3){background:#0e7c86}
+        .sc-domain{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:#fff;border:1px solid #d3dee8;border-radius:999px;padding:4px 12px;color:#52606d;font-size:.85rem}
+        .sc-shot-wrap{position:relative;padding-top:62.5%;overflow:hidden;background:#eee}.sc-shot{position:absolute;top:0;left:0;display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .35s ease}
+        .sc-card:hover .sc-shot{transform:scale(1.02)}
+        .sc-card-body{padding:22px}
+        .sc-tag{display:inline-block;margin:0 0 12px;padding:5px 11px;border-radius:999px;background:#e0f2f3;color:#0b5f67;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+        .sc-card h3{margin:0 0 10px;color:var(--sc-navy);font-size:1.35rem;line-height:1.2}
+        .sc-card p{margin:0 0 18px;line-height:1.55}
+        .sc-visit{color:var(--sc-teal);font-weight:700;text-decoration:none}
+        .sc-visit:hover{text-decoration:underline}
+        .sc-visit:focus-visible,.sc-call:focus-visible{outline:3px solid var(--sc-orange);outline-offset:3px;border-radius:4px}
+        .sc-work-cta{margin-top:44px;text-align:center}
+        .sc-work-cta p{margin:0 0 16px;color:var(--sc-navy);font-size:1.45rem;font-weight:700}
+        .sc-call{display:inline-block;padding:14px 26px;border-radius:999px;background:var(--sc-navy);color:#fff;font-weight:700;text-decoration:none}
+        .sc-call:hover{background:var(--sc-teal)}
+        @media (max-width:980px){.sc-work-grid{grid-template-columns:repeat(2,1fr)}.sc-card,.sc-card:nth-child(-n+2){grid-column:span 1}.sc-card:last-child{grid-column:span 2}}
+        @media (max-width:640px){.sc-work{padding:52px 16px}.sc-work-grid{grid-template-columns:1fr}.sc-card,.sc-card:nth-child(-n+2),.sc-card:last-child{grid-column:span 1}}
+        @media (prefers-reduced-motion:reduce){.sc-card,.sc-shot{transition:none}.sc-card:hover{transform:none}.sc-card:hover .sc-shot{transform:none}}
+      </style>
+      <div class="sc-work-inner">
+    <p class="sc-work-eyebrow">Recent Work</p>
+    <h2 id="sc-work-heading">Bringing Their Vision Online</h2>
+    <p class="sc-work-sub">Real people, real businesses, live websites built from scratch. Click any site to see it for yourself.</p>
+    <div class="sc-work-grid">
+      <article class="sc-card">
+        <div class="sc-browser" aria-hidden="true"><span class="sc-dots"><span></span><span></span><span></span></span><span class="sc-domain">lannieluxurytransport.com</span></div>
+        <div class="sc-shot-wrap"><img class="sc-shot" src="img/work-lannies.webp" alt="Homepage of Lannie's Luxury Transport showing private car service and light cargo delivery" width="1600" height="1000" loading="lazy"></div>
+        <div class="sc-card-body"><span class="sc-tag">Local Service, Chicago</span><h3>Lannie's Luxury Transport</h3><p>One owner, two services: private rides and light cargo delivery. The site explains both without confusing either customer, and sends both to one quote request.</p><a class="sc-visit" href="https://lannieluxurytransport.com/" target="_blank" rel="noopener">Visit live site &rarr;</a></div>
+      </article>
+      <article class="sc-card">
+        <div class="sc-browser" aria-hidden="true"><span class="sc-dots"><span></span><span></span><span></span></span><span class="sc-domain">mixmastermcquay.com</span></div>
+        <div class="sc-shot-wrap"><img class="sc-shot" src="img/work-mcquay.webp" alt="Homepage of DJ Mario McQuay with bookings open for 2026 and 2027" width="1600" height="1000" loading="lazy"></div>
+        <div class="sc-card-body"><span class="sc-tag">Entertainment, Bookings</span><h3>DJ Mario McQuay</h3><p>A veteran DJ who needed energy, reviews, event photos, and bookings in one place. Built to feel like the dance floor and still make booking easy.</p><a class="sc-visit" href="https://mixmastermcquay.com/" target="_blank" rel="noopener">Visit live site &rarr;</a></div>
+      </article>
+      <article class="sc-card">
+        <div class="sc-browser" aria-hidden="true"><span class="sc-dots"><span></span><span></span><span></span></span><span class="sc-domain">dotherightthing.llc</span></div>
+        <div class="sc-shot-wrap"><img class="sc-shot" src="img/work-dotherightthing.webp" alt="Homepage of Do The Right Thing LLC, fundraising consultant Ashley Howard" width="1600" height="1000" loading="lazy"></div>
+        <div class="sc-card-body"><span class="sc-tag">Consultant, Fundraising</span><h3>Do The Right Thing LLC</h3><p>Fundraising consultant Ashley Howard sells trust and relationships. Her site leads with that, then lays out campaign, strategy, and event services.</p><a class="sc-visit" href="https://dotherightthing.llc/" target="_blank" rel="noopener">Visit live site &rarr;</a></div>
+      </article>
+      <article class="sc-card">
+        <div class="sc-browser" aria-hidden="true"><span class="sc-dots"><span></span><span></span><span></span></span><span class="sc-domain">katarapatton.com</span></div>
+        <div class="sc-shot-wrap"><img class="sc-shot" src="img/work-katara.webp" alt="Homepage of author Katara Washington Patton featuring Faith of Our Teen Girls" width="1600" height="1000" loading="lazy"></div>
+        <div class="sc-card-body"><span class="sc-tag">Author and Speaker</span><h3>Katara Washington Patton</h3><p>Author and speaker with books to preorder, a newsletter to grow, and speaking requests to collect. One home for all three.</p><a class="sc-visit" href="https://katarapatton.com/" target="_blank" rel="noopener">Visit live site &rarr;</a></div>
+      </article>
+      <article class="sc-card">
+        <div class="sc-browser" aria-hidden="true"><span class="sc-dots"><span></span><span></span><span></span></span><span class="sc-domain">catsrenovation.com</span></div>
+        <div class="sc-shot-wrap"><img class="sc-shot" src="img/work-cats.webp" alt="Homepage of Cumberland Area Trade Services, home renovation in South Central Kentucky" width="1600" height="1000" loading="lazy"></div>
+        <div class="sc-card-body"><span class="sc-tag">Contractor, Kentucky</span><h3>Cumberland Area Trade Services</h3><p>A Kentucky home renovation contractor. Services, project photos, and a clear path to request a free estimate.</p><a class="sc-visit" href="https://catsrenovation.com/" target="_blank" rel="noopener">Visit live site &rarr;</a></div>
+      </article>
+    </div>
+    <div class="sc-work-cta"><p>Your business could be next.</p><a class="sc-call" href="tel:+13126852933">Call 312-685-2933</a></div>
       </div>
     </section>
 
@@ -249,71 +319,6 @@
       <p class="tm-photo-credit">Green Line, Chicago</p>
     </section>
 
-    <!-- Gallery -->
-    <section id="gallery" class="tm-section-pad-top">
-      <div class="container tm-container-gallery">
-        <div class="text-center">
-          <h2 class="tm-text-primary tm-section-title mb-4">Gallery</h2>
-          <p class="mx-auto tm-section-desc text-center">
-            This gallery showcases the variety of websites SiteCraft Studio has built and supports, spanning multiple industries and formats.
-          </p>
-        </div>
-
-        <div class="tm-gallery-container">
-          <div class="carousel-wrap">
-            <button class="carousel-btn carousel-btn--prev" type="button" aria-label="Previous project" data-carousel-target="gallery-track">‹</button>
-
-            <div class="carousel-track" id="gallery-track">
-              <figure class="tm-gallery-item">
-                <a href="img/Site1.webp" class="tm-gallery-item-link">
-                  <picture>
-                    <source srcset="img/Site1-tn.webp" type="image/webp">
-                    <img src="img/Site1-tn.png" alt="Author Writer Publisher — author platform website built by SiteCraft Studio" loading="lazy">
-                  </picture>
-                  <figcaption><h2>Author Writer Publisher</h2></figcaption>
-                </a>
-              </figure>
-              <figure class="tm-gallery-item">
-                <a href="img/site2.webp" class="tm-gallery-item-link">
-                  <picture>
-                    <source srcset="img/site2-tn.webp" type="image/webp">
-                    <img src="img/site2-tn.png" alt="Junk Removal Restoration Cleanup — service business website built by SiteCraft Studio" loading="lazy">
-                  </picture>
-                  <figcaption><h2>Junk Removal Restoration Cleanup</h2></figcaption>
-                </a>
-              </figure>
-              <figure class="tm-gallery-item">
-                <a href="img/site3.webp" class="tm-gallery-item-link">
-                  <picture>
-                    <source srcset="img/site3-tn.webp" type="image/webp">
-                    <img src="img/site3-tn.png" alt="Recruiting, Job Placement &amp; Career Counseling — website built by SiteCraft Studio" loading="lazy">
-                  </picture>
-                  <figcaption><h2>Recruiting, Job Placement &amp; Career Counseling</h2></figcaption>
-                </a>
-              </figure>
-              <figure class="tm-gallery-item">
-                <a href="img/site4.webp" class="tm-gallery-item-link">
-                  <picture>
-                    <source srcset="img/site4-tn.webp" type="image/webp">
-                    <img src="img/site4-tn.png" alt="Military Support Counseling — nonprofit website built by SiteCraft Studio" loading="lazy">
-                  </picture>
-                  <figcaption><h2>Military Support Counseling</h2></figcaption>
-                </a>
-              </figure>
-            </div>
-
-            <button class="carousel-btn carousel-btn--next" type="button" aria-label="Next project" data-carousel-target="gallery-track">›</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <dialog id="lightbox" class="lightbox-dialog">
-      <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
-      <button class="lightbox-nav lightbox-nav--prev" type="button" aria-label="Previous image">‹</button>
-      <img id="lightbox-img" src="" alt="">
-      <button class="lightbox-nav lightbox-nav--next" type="button" aria-label="Next image">›</button>
-    </dialog>
 
     <!-- Contact -->
     <section id="contact" class="tm-section-pad-top tm-photo-section">
@@ -379,7 +384,6 @@
 
     <script src="js/nav.js" defer></script>
     <script src="js/carousel.js" defer></script>
-    <script src="js/lightbox.js" defer></script>
     <script>
       const form = document.getElementById('contactForm');
       const submitBtn = form.querySelector('button[type="submit"]');
